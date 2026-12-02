@@ -1,0 +1,31 @@
+# MentionFox starter apps
+
+Two small, forkable apps that read a MentionFox Snapshot on an investor or on the other side of a commercial deal. Each is a Next.js + TypeScript app you can deploy to Vercel in a few clicks. The key stays on the server.
+
+| App | What it does |
+| --- | --- |
+| [investor-check](./investor-check) | Check an investor before you pitch. Read what the public record says about the person or firm you are about to pitch. |
+| [counterparty-check](./counterparty-check) | Counterparty check before you sign. Read what the public record says about the business or owner on the other side of a commercial deal. |
+
+Both call the MentionFox server at https://mentionfox.com/mcp with your own key, so the credits are yours and the apps cost the maker nothing per run. A Snapshot is the short read. When you want the long, fixed written version, use **Order Full Report** on https://mentionfox.com .
+
+What a call costs: https://mentionfox.com/pricing . No price is written into these apps.
+
+## Get a key
+
+Sign in at https://mentionfox.com and create a personal key at https://mentionfox.com/dashboard/mcp-token . Put it in `MENTIONFOX_API_KEY` on the server (never in browser code, never in a URL).
+
+## Deploy
+
+- investor-check: [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FOsakaSaul%2Fmentionfox-templates&root-directory=investor-check&env=MENTIONFOX_API_KEY&envDescription=Your%20MentionFox%20key&envLink=https%3A%2F%2Fmentionfox.com%2Fdashboard%2Fmcp-token) (asks for your key)
+- counterparty-check: [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FOsakaSaul%2Fmentionfox-templates&root-directory=counterparty-check&env=MENTIONFOX_API_KEY&envDescription=Your%20MentionFox%20key&envLink=https%3A%2F%2Fmentionfox.com%2Fdashboard%2Fmcp-token) (asks for your key)
+
+## Use it responsibly
+
+MentionFox is not a consumer reporting agency. Do not use it to make decisions about credit, employment, housing or insurance eligibility.
+
+These apps show what is on the public record, with its sources and what could not be checked. They give no score and no verdict. They are for investor and counterparty diligence, journalism and your own preparation. Terms: https://mentionfox.com/legal
+
+## For coding agents
+
+Read `AGENTS.md` here and in each app folder.
