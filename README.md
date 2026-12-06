@@ -7,7 +7,14 @@ Two small, forkable apps that read a MentionFox Snapshot on an investor or on th
 | [investor-check](./investor-check) | Check an investor before you pitch. Read what the public record says about the person or firm you are about to pitch. |
 | [counterparty-check](./counterparty-check) | Counterparty check before you sign. Read what the public record says about the business or owner on the other side of a commercial deal. |
 
-Both call the MentionFox server at https://mentionfox.com/mcp with your own key, so the credits are yours and the apps cost the maker nothing per run. A Snapshot is the short read. When you want the long, fixed written version, use **Order Full Report** on https://mentionfox.com .
+Two small tools that need no deploy sit beside them:
+
+| Tool | What it does |
+| --- | --- |
+| [alerts-to-slack-discord](./alerts-to-slack-discord) | A daily post to Slack or Discord of what people said about your topic, each with its link. One file, GitHub Actions workflow included. |
+| [google-sheets](./google-sheets) | A MentionFox menu in your own Google Sheet: a short brief for each company you list, or a topic scan as rows. |
+
+Both starter apps call the MentionFox server at https://mentionfox.com/mcp with your own key, so the credits are yours and the apps cost the maker nothing per run. A Snapshot is the short read. When you want the long, fixed written version, use **Order Full Report** on https://mentionfox.com .
 
 What a call costs: https://mentionfox.com/pricing . No price is written into these apps.
 

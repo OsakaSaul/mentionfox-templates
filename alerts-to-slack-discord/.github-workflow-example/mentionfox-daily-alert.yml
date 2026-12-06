@@ -1,0 +1,23 @@
+# Copy this file to .github/workflows/ in your own repository.
+# Add two repository secrets: MENTIONFOX_API_KEY and WEBHOOK_URL (never paste either into this file).
+name: MentionFox daily alert
+on:
+  schedule:
+    - cron: "0 23 * * *"   # once a day (UTC); every run spends MentionFox credits
+  workflow_dispatch:
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: OsakaSaul/mentionfox-templates
+          sparse-checkout: alerts-to-slack-discord
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node alerts-to-slack-discord/mentionfox-alert.mjs
+        env:
+          MENTIONFOX_API_KEY: ${{ secrets.MENTIONFOX_API_KEY }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          TOPIC: "Your brand name"
+          HOURS_BACK: "24"
